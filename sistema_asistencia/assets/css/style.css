@@ -1,0 +1,290 @@
+/* =========================================
+   CONFIGURACIÓN GLOBAL
+   ========================================= */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif; 
+}
+
+body { 
+    background-color: #f8f9fa; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+/* =========================================
+   HEADER RESTAURADO (Estilo Oficial)
+   ========================================= */
+.main-header {
+    background-color: white;
+    padding: 12px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #FF5B60;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container { 
+    display: flex; 
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo { 
+    height: 60px; 
+    margin-right: 18px; 
+}
+
+.brand-name { 
+    color: #FF5B60; 
+    font-size: 14px; 
+    font-weight: 700;
+    line-height: 1.2; 
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nav-menu ul { 
+    list-style: none; 
+    display: flex; 
+    align-items: center;
+}
+
+.nav-menu ul li { 
+    margin-left: 30px; 
+}
+
+.nav-menu ul li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-menu ul li a:hover { 
+    color: #FF5B60; 
+    background-color: #fff5f5;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+   ========================================= */
+.container {
+    max-width: 1300px; 
+    width: 92%;
+    margin: 40px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    flex: 1;
+}
+
+.welcome-section h1, h2 {
+    color: #FF5B60;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   BOTONES Y ACCIONES (CON EL AMARILLO QUE FALTABA)
+   ========================================= */
+.btn-principal {
+    background-color: #333;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+}
+
+.btn-principal:hover { 
+    background-color: #FF5B60; 
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 91, 96, 0.3);
+}
+
+/* NUEVO: BOTÓN DE FILTRAR AMARILLO */
+.btn-amarillo {
+    background-color: #FFD700 !important; /* Amarillo Oro */
+    color: #333 !important;
+    box-shadow: 0 4px 0 #ccac00; /* Efecto de profundidad */
+    padding: 14px 28px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 800;
+    transition: all 0.2s ease;
+}
+
+.btn-amarillo:hover {
+    background-color: #FFC107 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #b38600;
+}
+
+/* Botones de Iconos (Editar Amarillo / Eliminar Rojo) */
+.btn-accion {
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    color: white;
+    margin: 0 4px;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.1);
+}
+
+/* EDITAR AHORA ES AMARILLO */
+.btn-edit { 
+    background-color: #FFD700 !important; 
+    color: #333 !important; 
+}
+.btn-edit:hover { 
+    background-color: #FFC107 !important; 
+    transform: scale(1.1); 
+}
+
+.btn-delete { 
+    background-color: #FF5B60 !important; 
+}
+.btn-delete:hover { 
+    background-color: #e04a4f !important; 
+    transform: scale(1.1); 
+}
+
+/* BOTÓN GUARDAR VERDE (Para que no sea todo gris) */
+.btn-save-all {
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+    color: white;
+    padding: 16px 35px;
+    border-radius: 15px;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(40, 167, 69, 0.3);
+    transition: 0.3s;
+}
+
+.btn-save-all:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+}
+
+/* =========================================
+   TABLAS
+   ========================================= */
+.tabla-asistencia {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 30px;
+}
+
+.tabla-asistencia th {
+    background-color: #FF5B60;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tabla-asistencia th:first-child { border-radius: 15px 0 0 0; }
+.tabla-asistencia th:last-child { border-radius: 0 15px 0 0; }
+
+.tabla-asistencia td {
+    padding: 18px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Hover amarillento sutil para las filas */
+.tabla-asistencia tr:hover td { 
+    background-color: #fffdf2; 
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+.admin-footer {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 40px 0;
+    margin-top: auto;
+    border-top: 5px solid #FF5B60;
+}
+
+.footer-content {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.footer-logo-small {
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-contact p { 
+    font-size: 0.9rem; 
+    color: #aaa;
+    margin: 4px 0;
+}
+
+/* INPUTS PLANILLA */
+.select-asistencia, .input-planilla {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    font-size: 13px;
+    outline: none;
+    background-color: #fafafa;
+    transition: 0.3s;
+}
+
+.select-asistencia:focus, .input-planilla:focus {
+    border-color: #FFD700;
+    background-color: #fff;
+}
+
+/* =========================================
+   RESPONSIVO
+   ========================================= */
+@media (max-width: 1024px) {
+    .main-header { padding: 15px 30px; }
+    .container { width: 95%; padding: 25px; }
+    .footer-content { flex-direction: column; text-align: center; gap: 30px; }
+}
